@@ -4,6 +4,6 @@
 
 Direct Payments to contributors on Merit are posted here as Issues.
 
-# How to disable
+### How to disable
 
 Each issue contains all direct payments for one recipient. You can easily mute that Issue and never get notified of any notifications again.
